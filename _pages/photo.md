@@ -5,12 +5,12 @@ excerpt: # ""
 author_profile: true
 
 photo29:
-  - url: "/assets/images/261204_jon.jpg"
-    image_path: "/assets/images/261204_jon.jpg"
+  - url: "/assets/images/261204_jon.JPG"
+    image_path: "/assets/images/261204_jon.JPG"
     alt: "_"
     title: "04/12/2026 Congrats Dr Kong"
-  - url: "/assets/images/261204_all.jpg"
-    image_path: "/assets/images/261204_all.jpg"
+  - url: "/assets/images/261204_all.JPG"
+    image_path: "/assets/images/261204_all.JPG"
     alt: "_"
     title: "04/12/2026 Congrats Dr Kong"
     
