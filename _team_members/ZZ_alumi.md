@@ -3,7 +3,7 @@ name: Alumni
 position: We appreciate your contribution
 image: /assets/images/thankyou.jpg
 ---
-• Hadrien Ng (2026-2027, Summer Internship & Final Year Project Student, HKU BBMS year 4)  
+• Hadrien Ng (2026-2027, Summer Internship & Final Year Project Student, HKU Biochemistry year 4)  
 • Yejun Choi (2025-2026, Final Year Project Student, HKU BBME year 4)  
 • Chun Hei Leung (2024, Summer Internship Student, HKU BBME year 3)  
 • Marcus Liu (2024, Summer Internship Student, HKU BBMS year 1)  
