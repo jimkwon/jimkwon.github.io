@@ -9,7 +9,9 @@ author_profile: true
 <sup>2</sup>: co-second author
 <sup>#</sup>: co-corresponding author
 
-* **Kong J**<sup>1</sup>, **Leung SSK**<sup>1</sup>, **Wu G**, **Lau CF**, Mok BWY, Weng M, Jauch R, Chen H, **Kwon SC** (2026) High-resolution, high-throughput screening reveals potent target sites for RNAi and Cas13 systems. **bioRxiv** [link](https://www.biorxiv.org/content/10.1101/2025.11.17.688664v3)  
+*	**Lam JKC<sup>#</sup>**, Ng H, **Kwon SC<sup>#</sup>** (2026) Protocol for a high-throughput in vitro cleavage assay for Cas13 motif discovery. **STAR Protocols** (accepted)
+* Scales JL1, Barbour JA1, Goldstein AM1, Hennessey R, Xu M, Dennis AJ, Papiernik S, Kim J, Das S, Yang H, **Kwon SC**, Gladysz K, Thakur R, Yon J, Bui-Raborn L, Stewart DR, Chari R, Hyland PL, Choi J, Zhang T, Luo W, Teferi K, Andresson T, Li X, Jones KM, Hutchinson A, Hicks BD, Diver WR, Lori A, Moore SC, Tucker MA, Sargen MR, Brown KM<sup>#</sup>, Wong JWH<sup>#</sup>, Yang XR<sup>#</sup> (2026) Disruption of CTCF binding by germline non-coding variants in CDKN2B suppress CDKN2A expression and predispose to melanoma. **The American Journal of Human Genetics** (accepted)
+* **Kong J**<sup>1</sup>, **Leung SSK**<sup>1</sup>, **Wu G**, **Lau CF**, Mok BWY, Weng M, Jauch R, Chen H, **Kwon SC** (2026) High-resolution, high-throughput screening reveals potent target sites for RNAi and Cas13 systems. (Under review) **bioRxiv** [link](https://www.biorxiv.org/content/10.1101/2025.11.17.688664v3)  
 * **Lam JKC**, **Leung SSK**, **Li JYK**, **Cheng ECK**, **Kwon SC** (2026) Molecular basis of target RNA cleavage by Cas13. **Nature Communications** [link](https://doi.org/10.1038/s41467-026-71578-7)  
 * Wang P, Mak VCY, Rao L, Wu Q, Zhou Y, Sharma R, **Kwon SC**, Cheung LWT (2025) p85β acts as a transcription cofactor and cooperates with BCLAF1 in the nucleus. **Nature Communications** 16, 2042 [link](https://pubmed.ncbi.nlm.nih.gov/40016211/)  
 * **Cheng ECK**, **Lam JKC**, **Kwon SC** (2025) Cytosolic CRISPR RNA for efficient application of RNA-targeting CRISPR-Cas systems. **EMBO Reports** 26, 1891 [link](https://pubmed.ncbi.nlm.nih.gov/40011676/)     
