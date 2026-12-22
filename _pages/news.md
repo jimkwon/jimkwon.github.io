@@ -3,11 +3,14 @@ permalink: /news/
 title: "What's new?"
 author_profile: true
 ---
+**30 Nov 2026**  
+Joe has been awarded the SBMS Outstanding Research Postgraduate Award.  
+  
 **28 Nov 2026**  
 Jonathan became a PhD!  
   
 **26 Nov 2026**  
-Our research is highlighted in [South China Morning Post](https://www.scmp.com/specialist-publications/special-reports/topics/healthy-ageing-november-2026/article/3375024/hope-horizon-parkinsons-huntingtons-hong-kong-scientists-explore-gene-therapy).  
+Our research was highlighted in [South China Morning Post](https://www.scmp.com/specialist-publications/special-reports/topics/healthy-ageing-november-2026/article/3375024/hope-horizon-parkinsons-huntingtons-hong-kong-scientists-explore-gene-therapy).  
   
 **1 Sep 2026**  
 Brian joined the lab.  
@@ -28,7 +31,7 @@ Chul gave a talk at Delft University of Technology, Netherlands (host: Chirlmin 
 Chul gave an invited talk at 20th Microsymposium on RNA Biology, Vienna, Austria.  
 
 **28 May 2026**  
-Our research is highlighted in [HKU Med news](https://www.med.hku.hk/en/news/press/20260528-hkumed-develops-innovative-tool-to-repair-genetic-errors) (and other public news, such as [Phys.org](https://phys.org/news/2026-06-rna-patch-tool-faulty-messages.html) and [EurekAlret!](https://www.eurekalert.org/news-releases/1131922)).  
+Our research was highlighted in [HKU Med news](https://www.med.hku.hk/en/news/press/20260528-hkumed-develops-innovative-tool-to-repair-genetic-errors) (and other public news, such as [Phys.org](https://phys.org/news/2026-06-rna-patch-tool-faulty-messages.html) and [EurekAlret!](https://www.eurekalert.org/news-releases/1131922)).  
 
 **26 May 2026**  
 Chul gave a talk at 2026 Frontiers in RNA research (organizer: Ying Li).  
